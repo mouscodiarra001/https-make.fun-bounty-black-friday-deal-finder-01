@@ -1,4 +1,4 @@
-MIT License
+MIT Licensestarter/ : main.ts, serve.ts, shots.json, LICENSE (SPDX MIT déjà présent), app/{index.html,main.js,views.js,data.js,style.css}, vendor/makefun-frontend.ts, 3 captures JPG
 
 Copyright (c) 2026 mouscodiarra001
 
